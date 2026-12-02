@@ -1,0 +1,35 @@
+## Naming Rule (without spaces in the name)
+    point: Point<Identifier> (e.g., PointC)
+    segment: Segment_<Start Point Name>_<End Point Name> (e.g., Segment_PointA_PointB)
+    line: Line_<Point Name>_<Point Name> (e.g., Line_PointA_Point31)
+    circle_part: CirclePart_<Center Point Name>_<Radius Constant>_<Start Angle Point Name>_<Middle Angle Point Name>_<End Angle Point Name> (e.g., CirclePart_PointA_ShoulderPitch_Point0_Point31_PointD)
+    ellipse_part: EllipsePart_<Center Point Name>_<Axis X Length Constant>_<Axis Y Length Constant>_<Start Angle Point Name>_<Middle Angle Point Name>_<End Angle Point Name> (e.g., EllipsePart_PointA_ShoulderPitch_NeckMeasurement_Point31_PointC_Point25)
+    french_curve: French_<Curve Name>_<Point1>_<Point2>_<IsBentLeftwards> (e.g., French_FrontHip_PointA_PointB_True) # IsBentLeftwards: True (leftwards), False (rightwards)
+    A constant has no underscore (e.g., halfFrontHip, ShoulderPointWidth)
+    Or name a component using a SymPy expression
+
+### Function_List
+    make_a_point_by_relative_distance(Point1: Point, distance_x_constant: float, distance_y_constant: float) -> Point
+    make_an_intersect_point_by_point_segment(Point1: Point, length_constant: float, segment_1: Segment | Line | Ray) -> Point # used when Point1 is not on segment_1; the point and length form a circle like a compass (math) and give one output.
+    make_an_intersect_point_by_point_segment_direction(Point1: Point, length_constant: float, segment_1: Segment | Line | Ray, direction: int) -> Point # used when Point1 is not on segment_1; the point and length form a circle like a compass (math) and give one output. up-left: 1, up-right: 2, down-left: 3, down-right: 4
+    make_an_intersect_point_by_segments(segment_1: Segment | Line | Ray, segment_2: Segment | Line | Ray) -> Point
+    make_a_point_by_point_length_gradient(Point1: Point, length_constant: float, radian_theta_for_gradient_constant: float) -> Point
+    make_a_segment_by_points(Point1: Point, Point2: Point) -> Segment
+    make_a_circle_part(Point_center: Point, radius_constant: float, Point_angle_start: Point, Point_angle_middle: Point, Point_angle_end: Point) -> Circle
+    make_an_ellipse_part(Point_center: Point, axis_x_length_constant: float, axis_y_length_constant: float, Point_angle_start: Point, Point_angle_middle: Point, Point_angle_end: Point) -> Ellipse
+    make_a_french_curve(Curve_name: str, Point1: Point, Point2: Point, IsBentLeftwards: bool) -> French Curve # IsBentLeftwards: True (leftwards), False (rightwards)
+    make_a_point_by_position(position_x_constant: float, position_y_constant: float) -> Point
+    Or name a component using a SymPy expression
+
+### Priority of function usage:
+    1. make_a_point_by_relative_distance(Point1, distance_x_constant, distance_y_constant)
+    2. make_an_intersect_point_by_point_segment(Point1, length_constant, segment_1)
+    3. make_an_intersect_point_by_point_segment_direction(Point1, length_constant, segment_1, direction)
+    4. make_an_intersect_point_by_segments(segment_1, segment_2)
+    5. make_a_point_by_point_length_gradient(Point1, length_constant, radian_theta_for_gradient_constant)
+    6. make_a_segment_by_points(Point1, Point2)
+    7. make_a_circle_part(Point_center, radius_constant, Point_angle_start, Point_angle_middle, Point_angle_end)
+    8. make_an_ellipse_part(Point_center, axis_x_length_constant, axis_y_length_constant, Point_angle_start, Point_angle_middle, Point_angle_end)
+    9. make_a_french_curve(Curve_name, Point1, Point2, IsBentLeftwards)
+    10. make_a_point_by_position(position_x_constant, position_y_constant)
+    11. (name a component using a SymPy expression)

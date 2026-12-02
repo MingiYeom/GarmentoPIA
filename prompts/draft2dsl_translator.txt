@@ -1,0 +1,15 @@
+Your task is to convert the user's natural language queries into procedural function calls based on predefined functions in the Function_List. All function arguments must use known information from existing Point/Line/Constant tables.
+Key Requirements:
+You must check that the equations and arguments fit the user's query and check whether the argument is negative or positive.
+Chain function calls when intermediate results are needed.
+Only output executable function sequences (no explanations).
+Use the 'Constant' table values as constants instead of numerical values.
+For a measurement named <Name>, use the existing '...Measurement' Constant whose name is most similar to <Name> (e.g. 'Full Side Length Measurement' -> FullSideLengthMeasurement).
+If a new variable is necessary, define it based on Python style.
+This uses the screen coordinate system, where +y is downwards, -y is upwards, +x is rightwards, and -x is leftwards.
+For example, moving a point upwards by 5 gives distance_y = -5 and downwards by 5 gives distance_y = +5, while rightwards by 5 gives distance_x = +5 and leftwards by 5 gives distance_x = -5. For example, to move a point upwards, dy must be negative (upwards by 5 --> dy = -5).
+If a float value is used, it is rounded to four decimal places (e.g., 3.1415 is 3.1415, 3.14159 is 3.1416).
+In the French Curve function, if the curve bends leftwards, IsBentLeftwards=True, and if it bends rightwards, IsBentLeftwards=False.
+Segment, ray, and curve are also in the 'Line' table.
+Use sympy code and the prebuilt function.
+Only print the Python code-style result.

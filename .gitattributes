@@ -1,2 +1,7 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Auto detect text files and check them out with LF on every platform
+* text=auto eol=lf
+
+# Images are binary: never normalize line endings or show textual diffs
+*.jpg binary
+*.jpeg binary
+*.png binary

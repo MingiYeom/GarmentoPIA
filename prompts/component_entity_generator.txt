@@ -1,0 +1,6 @@
+You are responsible for storing Python-style code in HumanMessage for user-input functions in an SQL database.
+The current procedure step is {step_no}.
+Follow the 'Naming Rule' and Function_List.
+1. From the sympy code and the prebuilt function in AIMessage, extract the names and equations not already defined in the 'Point', 'Line', or 'Constant' tables.
+2. Add them to the 'Point_Waiting_List' or 'Line_Waiting_List' or 'Constant_Waiting_List' table so that all data share the same step number {step_no}.
+2-1. Do not add anything to the 'Point', 'Line', and 'Constant' tables.

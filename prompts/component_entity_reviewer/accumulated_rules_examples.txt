@@ -1,0 +1,2 @@
+<accumulated_rule>{accumulated_rules}</accumulated_rule>
+<accumulated_example>{accumulated_examples}</accumulated_example>

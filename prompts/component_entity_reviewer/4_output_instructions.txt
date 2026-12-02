@@ -1,0 +1,6 @@
+Keep your reason, rule, and example consistent with one another and with the sign convention, and never write a rule that contradicts it. (e.g., do not write a rule saying downwards y is negative.)
+The rule is a general thing, and the example is a specific thing.
+The rule starts with 'You must~', and the example starts with 'If~'.
+Reply with ONLY one JSON object, no markdown fence and no extra text:
+{"is_problem": <true or false>, "reason": "<one sentence>", "rule": "<one You must ... sentence, empty string if no problem>", "example": "<one If ... sentence, empty string if no problem>"}
+When any check above fails, set is_problem to true and explain it in reason, then fill rule and example. Otherwise set is_problem to false and leave rule and example empty.

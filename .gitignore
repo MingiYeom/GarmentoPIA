@@ -1,0 +1,9 @@
+# Manuscript and other private working files (never commit)
+/temp/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+*.swp

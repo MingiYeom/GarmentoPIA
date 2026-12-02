@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use GarmentoPIA in your research, please cite the paper (see preferred-citation)."
+title: "GarmentoPIA: Generating garment pattern models using intelligent agents"
+type: dataset
+authors:
+  - family-names: Yeom
+    given-names: Mingi
+    affiliation: "Korea Advanced Institute of Science and Technology"
+  - family-names: Shin
+    given-names: Rimsoo
+    affiliation: "Korea Advanced Institute of Science and Technology"
+  - family-names: Lee
+    given-names: Sung-Hee
+    affiliation: "Korea Advanced Institute of Science and Technology"
+repository-code: "https://github.com/MingiYeom/GarmentoPIA"
+license: CC-BY-4.0
+keywords:
+  - garment pattern modeling
+  - prompt refinement
+  - domain-specific language (DSL)
+  - large language model (LLM)
+preferred-citation:
+  type: article
+  title: "GarmentoPIA: Generating garment pattern models using intelligent agents"
+  authors:
+    - family-names: Yeom
+      given-names: Mingi
+    - family-names: Shin
+      given-names: Rimsoo
+    - family-names: Lee
+      given-names: Sung-Hee
+  journal: "Computational Visual Media"
+  volume: 12
+  issue: 4
+  start: 959
+  end: 987
+  year: 2026
+  month: 8
+  doi: "10.26599/CVM.2026.9450567"
+  issn: "2096-0433"
+  publisher:
+    name: "Tsinghua University Press"
+  license: CC-BY-4.0
+  url: "https://doi.org/10.26599/CVM.2026.9450567"
